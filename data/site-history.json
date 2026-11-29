@@ -261,43 +261,43 @@
   },
   "abrandao.com": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "antoniocanada.com": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "arxiv.org": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "browserytools.com": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "calc.cloudyhome.org": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "calculator.simontharby.com": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "cesarsystems.com.mx": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "easypodcasts.live": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "kalkki.raikas.dev": {
     "first_seen": "2026-10-16",
@@ -306,23 +306,23 @@
   },
   "mira-nontraditionary-nonfugitively.ngrok-free.dev": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "tonestack.yuriturov.com": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "tooladda.online": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "youtu.be": {
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 11
+    "last_seen": "2026-11-29",
+    "observed_run_count": 12
   },
   "ope.ezegatica.com": {
     "first_seen": "2026-10-19",
@@ -331,12 +331,17 @@
   },
   "cgtvisualiser.co.uk": {
     "first_seen": "2026-11-05",
-    "last_seen": "2026-11-25",
-    "observed_run_count": 6
+    "last_seen": "2026-11-29",
+    "observed_run_count": 7
   },
   "box4.dev": {
     "first_seen": "2026-11-10",
     "last_seen": "2026-11-26",
     "observed_run_count": 5
+  },
+  "datecalx.com": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "observed_run_count": 1
   }
 }
